@@ -2,7 +2,7 @@
 
 Electronics, electrical systems and industrial automation (PLC). Based in Andalusia, Spain.
 
-Currently studying Industrial Engineering and Management (*Ingeniería de Organización Industrial*).
+Currently studying Industrial Organization Engineering.
 
 ### What I do
 
