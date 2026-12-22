@@ -1,23 +1,19 @@
-# hey, I'm Felix 👋
+# Felix Sasian Pacheco
 
-I build things. Sometimes they work. Sometimes they teach me why they didn't.
+Electronics, electrical systems and industrial automation (PLC). Based in Andalusia, Spain.
 
-Software, hardware, the stuff in between — I make all of it.
+Currently studying Industrial Engineering and Management (*Ingeniería de Organización Industrial*).
 
----
+### What I do
 
-### what I'm up to
+- **Industrial automation:** PLC programming, HMI and plant monitoring
+- **Electrical:** electrical design and documentation
+- **Electronics:** PCB design and embedded firmware
 
-- 🔧 Building tools that solve real problems — check out [FSP Labs](https://github.com/FSP-Labs)
-- 🛠️ Making things with my hands (yes, physical things too)
-- 🧪 Breaking stuff so I can learn how to fix it
+### Side projects
 
----
+- **[DMRCrack](https://github.com/FSP-Labs/FSP.DMRCrack)**: GPU-accelerated ARC4 key recovery for DMR radio research (C, CUDA, ROCm)
 
-### find me
+### Tools
 
-[![GitHub](https://img.shields.io/badge/FSP--Labs-org-181717?logo=github)](https://github.com/FSP-Labs)
-
----
-
-*if it compiles, ship it* 🚀
+Siemens TIA Portal · EPLAN · C · C#
