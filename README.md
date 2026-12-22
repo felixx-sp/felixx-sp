@@ -2,8 +2,6 @@
 
 Electronics, electrical systems and industrial automation (PLC). Based in Andalusia, Spain.
 
-Currently studying Industrial Organization Engineering.
-
 ### What I do
 
 - **Industrial automation:** PLC programming, HMI and plant monitoring
